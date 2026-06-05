@@ -1,0 +1,9 @@
+Package: com.elliotchen37.sptccnoads
+Name: SptccNoAds
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Remoove ads in sptcc
+Maintainer: Elliot CHEN
+Author: Elliot CHEN
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
